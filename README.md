@@ -3,8 +3,7 @@ An arpeggiator and sequencer for Monome Grid using iii
 
 Current Version 1.3.1
 
-[![arpiii 1.0 demo](img/arpiii_1.0_thumbnail.jpg)](https://www.youtube.com/watch?v=BHH4k8Uw0lQ)
-
+[arpiii 1.3 thumbnail](img/arpiii_1.3_thumbnail.jpg)
 
 ## Overview
 Arpiii is a performance arpeggiator with control over all parameters right from the grid. The intuitive UI makes navigation and use as easy as possible without needing to memorize obscure button presses.
